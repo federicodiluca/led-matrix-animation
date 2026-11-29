@@ -3,7 +3,7 @@
 Catalogo di animazioni natalizie in GIF per una rete LED da **16×64 pixel** (1,6 × 6,4 m, un LED ogni 10 cm)
 appesa in verticale e comandata da app via Bluetooth.
 
-**Sito con le anteprime:** https://federicodiluca.github.io/led-matrix-animation/
+**Sito con le anteprime:** https://led-matrix-animation.federicodiluca.com
 
 ## Come sono fatte le GIF
 
