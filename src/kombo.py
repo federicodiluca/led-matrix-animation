@@ -5,7 +5,7 @@ import os
 import sys
 import random
 from PIL import Image
-import vled, cled, bled, tled, gifw
+import vled, cled, bled, tled, nled, gled, gifw
 from vled import Frame, W, H
 
 MAXF = 48
@@ -41,9 +41,11 @@ def sc(key):
             'testone': bled.t1, 'babbo_saluta': bled.t2, 'babbo_sale': bled.t3,
             'albero': vled.scene_albero, 'albero_costr': tled.a1, 'albero_spirale': tled.a2,
             'albero_arcob': tled.a4, 'albero_vento': tled.a5, 'albero_contorno': tled.a7, 'albero_neve': tled.a8,
-            'pupazzo': vled.scene_pupazzo, 'regali': vled.scene_regali, 'slitta': vled.scene_luna_slitta,
+            'pupazzo': vled.scene_pupazzo, 'regali': gled.v10, 'slitta': vled.scene_luna_slitta,
             'cometa': vled.scene_cometa, 'bastoncino': cled.c06, 'pallina': cled.c07, 'rudolph': cled.c08,
             'fiocco': cled.c10, 'pioggia': cled.c11, 'camino': cled.c05,
+            'candela': nled.n01, 'caminetto': nled.n07, 'tazza': nled.n06, 'ghirlanda': nled.n04,
+            'campana': nled.n02, 'stella': nled.n03,
         }[key]()[0]
     return S[key]
 
@@ -58,44 +60,57 @@ def combo(parts, ms=110, trans=True):
 
 
 # --------------------------------------------------------------- le combo di Natale
-# 3 scene da ~15 fotogrammi a 140 ms = circa 2 secondi a scena, 6,5 secondi in tutto
-def k01():   # Babbo testone -> albero -> pupazzo
-    return combo([sub(sc('testone'), 15), sub(sc('albero'), 15), sub(sc('pupazzo'), 16)], 140)
+# 2 scene per combo, circa 3 secondi l'una, con una dissolvenza di 2 fotogrammi tra le due
+def dim(f, k):
+    g = Frame()
+    for y in range(H):
+        for x in range(W):
+            r, gg, b = f.p[y][x]
+            g.p[y][x] = (int(r * k), int(gg * k), int(b * k))
+    return g
 
 
-def k02():   # l'albero si costruisce -> Babbo grande saluta -> slitta sotto la luna
-    return combo([sub(sc('albero_costr'), 17), sub(sc('babbo_saluta'), 14), chunk(sc('slitta'), 0, 14)], 140)
+def combo2(a, b, ms=130):
+    fr = a + [dim(a[-1], 0.45), dim(b[0], 0.45)] + b + [dim(b[-1], 0.45), dim(a[0], 0.45)]
+    return fr, [ms] * len(fr)
 
 
-def k03():   # fiocco -> pallina -> albero con la neve sui rami
-    return combo([sub(sc('fiocco'), 12), sub(sc('pallina'), 16), sub(sc('albero_neve'), 18)], 140)
+def k01():   # Babbo testone -> albero con le luci
+    return combo2(sub(sc('testone'), 20), sub(sc('albero'), 20))
 
 
-def k04():   # Babbo grande sale -> Rudolph -> albero arcobaleno
-    return combo([sub(sc('babbo_sale'), 16, 0, 32), sub(sc('rudolph'), 14), sub(sc('albero_arcob'), 16)], 140)
+def k02():   # l'albero si costruisce -> Babbo grande saluta
+    return combo2(sub(sc('albero_costr'), 22), sub(sc('babbo_saluta'), 18))
 
 
-def k05():   # notte: cometa -> slitta -> albero contorno
-    return combo([sub(sc('cometa'), 14, 0, 42), chunk(sc('slitta'), 14, 14), sub(sc('albero_contorno'), 18)], 140)
+def k03():   # pupazzo -> albero con la neve sui rami
+    return combo2(sub(sc('pupazzo'), 20), sub(sc('albero_neve'), 20))
 
 
-def k06():   # torre di regali -> bastoncino -> albero con festone
-    return combo([sub(sc('regali'), 15, 7, 48), sub(sc('bastoncino'), 14), sub(sc('albero_spirale'), 17)], 140)
+def k04():   # Rudolph -> albero arcobaleno
+    return combo2(sub(sc('rudolph'), 20), sub(sc('albero_arcob'), 20))
 
 
-def k07():   # giro veloce: 5 scene brevi
-    return combo([sub(sc('testone'), 9), sub(sc('albero_spirale'), 8), sub(sc('pupazzo'), 8),
-                  sub(sc('rudolph'), 8), sub(sc('pallina'), 10)], 110)
+def k05():   # notte: stella cometa -> candela
+    return combo2(sub(sc('cometa'), 20, 0, 42), sub(sc('candela'), 20))
+
+
+def k06():   # regali grandi -> albero col festone
+    return combo2(sub(sc('regali'), 20, 0, 46), sub(sc('albero_spirale'), 20))
+
+
+def k07():   # caminetto -> cioccolata calda
+    return combo2(sub(sc('caminetto'), 20), sub(sc('tazza'), 20))
 
 
 COMBO_NATALE = [
-    ("K01_babbo_albero_pupazzo", k01),
-    ("K02_albero_si_accende_babbo_slitta", k02),
-    ("K03_fiocco_pallina_albero_neve", k03),
-    ("K04_babbo_sale_rudolph_albero_arcobaleno", k04),
-    ("K05_notte_cometa_slitta_albero", k05),
-    ("K06_regali_bastoncino_albero_festone", k06),
-    ("K07_giro_veloce_5_scene", k07),
+    ("K01_babbo_testone_albero", k01),
+    ("K02_albero_si_costruisce_babbo_saluta", k02),
+    ("K03_pupazzo_albero_neve", k03),
+    ("K04_rudolph_albero_arcobaleno", k04),
+    ("K05_cometa_candela", k05),
+    ("K06_regali_albero_festone", k06),
+    ("K07_caminetto_cioccolata", k07),
 ]
 
 

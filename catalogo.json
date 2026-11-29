@@ -32,8 +32,8 @@
     "name": "Babbo lancia regali",
     "file": "N09_babbo_lancia_regali.gif",
     "folder": "01_Babbo_Natale",
-    "frames": 48,
-    "secs": 5.3
+    "frames": 44,
+    "secs": 4.8
    },
    {
     "code": "V05",
@@ -366,8 +366,8 @@
     "name": "Regali torre",
     "file": "V10_regali_torre.gif",
     "folder": "06_Decorazioni_inverno",
-    "frames": 48,
-    "secs": 4.8
+    "frames": 46,
+    "secs": 5.1
    },
    {
     "code": "V11",
@@ -399,59 +399,59 @@
   "items": [
    {
     "code": "K01",
-    "name": "Babbo albero pupazzo",
-    "file": "K01_babbo_albero_pupazzo.gif",
+    "name": "Babbo testone albero",
+    "file": "K01_babbo_testone_albero.gif",
     "folder": "08_Combo_Natale",
-    "frames": 48,
-    "secs": 6.7
+    "frames": 44,
+    "secs": 5.7
    },
    {
     "code": "K02",
-    "name": "Albero si accende babbo slitta",
-    "file": "K02_albero_si_accende_babbo_slitta.gif",
+    "name": "Albero si costruisce babbo saluta",
+    "file": "K02_albero_si_costruisce_babbo_saluta.gif",
     "folder": "08_Combo_Natale",
-    "frames": 47,
-    "secs": 6.6
+    "frames": 44,
+    "secs": 5.7
    },
    {
     "code": "K03",
-    "name": "Fiocco pallina albero neve",
-    "file": "K03_fiocco_pallina_albero_neve.gif",
+    "name": "Pupazzo albero neve",
+    "file": "K03_pupazzo_albero_neve.gif",
     "folder": "08_Combo_Natale",
-    "frames": 48,
-    "secs": 6.7
+    "frames": 44,
+    "secs": 5.7
    },
    {
     "code": "K04",
-    "name": "Babbo sale rudolph albero arcobaleno",
-    "file": "K04_babbo_sale_rudolph_albero_arcobaleno.gif",
+    "name": "Rudolph albero arcobaleno",
+    "file": "K04_rudolph_albero_arcobaleno.gif",
     "folder": "08_Combo_Natale",
-    "frames": 48,
-    "secs": 6.7
+    "frames": 44,
+    "secs": 5.7
    },
    {
     "code": "K05",
-    "name": "Notte cometa slitta albero",
-    "file": "K05_notte_cometa_slitta_albero.gif",
+    "name": "Cometa candela",
+    "file": "K05_cometa_candela.gif",
     "folder": "08_Combo_Natale",
-    "frames": 48,
-    "secs": 6.7
+    "frames": 44,
+    "secs": 5.7
    },
    {
     "code": "K06",
-    "name": "Regali bastoncino albero festone",
-    "file": "K06_regali_bastoncino_albero_festone.gif",
+    "name": "Regali albero festone",
+    "file": "K06_regali_albero_festone.gif",
     "folder": "08_Combo_Natale",
-    "frames": 48,
-    "secs": 6.7
+    "frames": 44,
+    "secs": 5.7
    },
    {
     "code": "K07",
-    "name": "Giro veloce 5 scene",
-    "file": "K07_giro_veloce_5_scene.gif",
+    "name": "Caminetto cioccolata",
+    "file": "K07_caminetto_cioccolata.gif",
     "folder": "08_Combo_Natale",
-    "frames": 47,
-    "secs": 5.2
+    "frames": 44,
+    "secs": 5.7
    }
   ]
  }
