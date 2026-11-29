@@ -452,6 +452,14 @@
     "folder": "08_Combo_Natale",
     "frames": 44,
     "secs": 5.7
+   },
+   {
+    "code": "K08",
+    "name": "Albero festone pallina",
+    "file": "K08_albero_festone_pallina.gif",
+    "folder": "08_Combo_Natale",
+    "frames": 44,
+    "secs": 5.7
    }
   ]
  }

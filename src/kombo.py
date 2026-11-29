@@ -103,6 +103,10 @@ def k07():   # caminetto -> cioccolata calda
     return combo2(sub(sc('caminetto'), 20), sub(sc('tazza'), 20))
 
 
+def k08():   # albero col festone (A02) -> pallina che oscilla (C07)
+    return combo2(sub(sc('albero_spirale'), 20), sub(sc('pallina'), 20))
+
+
 COMBO_NATALE = [
     ("K01_babbo_testone_albero", k01),
     ("K02_albero_si_costruisce_babbo_saluta", k02),
@@ -111,6 +115,7 @@ COMBO_NATALE = [
     ("K05_cometa_candela", k05),
     ("K06_regali_albero_festone", k06),
     ("K07_caminetto_cioccolata", k07),
+    ("K08_albero_festone_pallina", k08),
 ]
 
 
