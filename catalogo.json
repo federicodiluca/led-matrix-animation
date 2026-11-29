@@ -1,0 +1,458 @@
+[
+ {
+  "folder": "01_Babbo_Natale",
+  "label": "Babbo Natale",
+  "items": [
+   {
+    "code": "B01",
+    "name": "Babbo testone HO",
+    "file": "B01_babbo_testone_HO.gif",
+    "folder": "01_Babbo_Natale",
+    "frames": 32,
+    "secs": 3.8
+   },
+   {
+    "code": "B02",
+    "name": "Babbo grande saluta",
+    "file": "B02_babbo_grande_saluta.gif",
+    "folder": "01_Babbo_Natale",
+    "frames": 32,
+    "secs": 3.8
+   },
+   {
+    "code": "B03",
+    "name": "Babbo grande sale scende",
+    "file": "B03_babbo_grande_sale_scende.gif",
+    "folder": "01_Babbo_Natale",
+    "frames": 38,
+    "secs": 3.8
+   },
+   {
+    "code": "N09",
+    "name": "Babbo lancia regali",
+    "file": "N09_babbo_lancia_regali.gif",
+    "folder": "01_Babbo_Natale",
+    "frames": 48,
+    "secs": 5.3
+   },
+   {
+    "code": "V05",
+    "name": "Babbo saluta",
+    "file": "V05_babbo_saluta.gif",
+    "folder": "01_Babbo_Natale",
+    "frames": 28,
+    "secs": 3.4
+   }
+  ]
+ },
+ {
+  "folder": "02_Alberi",
+  "label": "Alberi",
+  "items": [
+   {
+    "code": "A01",
+    "name": "Albero si costruisce",
+    "file": "A01_albero_si_costruisce.gif",
+    "folder": "02_Alberi",
+    "frames": 48,
+    "secs": 4.8
+   },
+   {
+    "code": "A02",
+    "name": "Albero festone spirale",
+    "file": "A02_albero_festone_spirale.gif",
+    "folder": "02_Alberi",
+    "frames": 24,
+    "secs": 2.4
+   },
+   {
+    "code": "A03",
+    "name": "Albero che cresce",
+    "file": "A03_albero_che_cresce.gif",
+    "folder": "02_Alberi",
+    "frames": 44,
+    "secs": 4.4
+   },
+   {
+    "code": "A04",
+    "name": "Albero arcobaleno",
+    "file": "A04_albero_arcobaleno.gif",
+    "folder": "02_Alberi",
+    "frames": 32,
+    "secs": 2.6
+   },
+   {
+    "code": "A05",
+    "name": "Albero nel vento",
+    "file": "A05_albero_nel_vento.gif",
+    "folder": "02_Alberi",
+    "frames": 32,
+    "secs": 3.5
+   },
+   {
+    "code": "A06",
+    "name": "Albero luci a onde",
+    "file": "A06_albero_luci_a_onde.gif",
+    "folder": "02_Alberi",
+    "frames": 24,
+    "secs": 2.2
+   },
+   {
+    "code": "A08",
+    "name": "Albero neve sui rami",
+    "file": "A08_albero_neve_sui_rami.gif",
+    "folder": "02_Alberi",
+    "frames": 40,
+    "secs": 4.4
+   },
+   {
+    "code": "V04",
+    "name": "Albero grande",
+    "file": "V04_albero_grande.gif",
+    "folder": "02_Alberi",
+    "frames": 24,
+    "secs": 2.9
+   }
+  ]
+ },
+ {
+  "folder": "03_Scritte_Natale",
+  "label": "Scritte Natale",
+  "items": [
+   {
+    "code": "C13",
+    "name": "Auguri che cadono",
+    "file": "C13_auguri_che_cadono.gif",
+    "folder": "03_Scritte_Natale",
+    "frames": 48,
+    "secs": 4.8
+   },
+   {
+    "code": "S2",
+    "name": "Buon natale",
+    "file": "S2_buon_natale.gif",
+    "folder": "03_Scritte_Natale",
+    "frames": 44,
+    "secs": 4.4
+   },
+   {
+    "code": "V06",
+    "name": "Auguri",
+    "file": "V06_auguri.gif",
+    "folder": "03_Scritte_Natale",
+    "frames": 30,
+    "secs": 3.0
+   },
+   {
+    "code": "V07",
+    "name": "Buon natale",
+    "file": "V07_buon_natale.gif",
+    "folder": "03_Scritte_Natale",
+    "frames": 46,
+    "secs": 4.6
+   }
+  ]
+ },
+ {
+  "folder": "04_Capodanno",
+  "label": "Capodanno",
+  "items": [
+   {
+    "code": "C03",
+    "name": "Fuochi e 2027",
+    "file": "C03_fuochi_e_2027.gif",
+    "folder": "04_Capodanno",
+    "frames": 48,
+    "secs": 4.8
+   },
+   {
+    "code": "C04",
+    "name": "Conto alla rovescia",
+    "file": "C04_conto_alla_rovescia.gif",
+    "folder": "04_Capodanno",
+    "frames": 48,
+    "secs": 4.8
+   },
+   {
+    "code": "N10",
+    "name": "Spumante stappa",
+    "file": "N10_spumante_stappa.gif",
+    "folder": "04_Capodanno",
+    "frames": 46,
+    "secs": 4.6
+   },
+   {
+    "code": "N11",
+    "name": "Orologio mezzanotte",
+    "file": "N11_orologio_mezzanotte.gif",
+    "folder": "04_Capodanno",
+    "frames": 48,
+    "secs": 5.8
+   },
+   {
+    "code": "S3",
+    "name": "Fuochi",
+    "file": "S3_fuochi.gif",
+    "folder": "04_Capodanno",
+    "frames": 47,
+    "secs": 4.7
+   },
+   {
+    "code": "S4",
+    "name": "Buon 2027",
+    "file": "S4_buon_2027.gif",
+    "folder": "04_Capodanno",
+    "frames": 46,
+    "secs": 4.6
+   }
+  ]
+ },
+ {
+  "folder": "05_Befana",
+  "label": "Befana",
+  "items": [
+   {
+    "code": "C09",
+    "name": "Calza befana",
+    "file": "C09_calza_befana.gif",
+    "folder": "05_Befana",
+    "frames": 48,
+    "secs": 4.8
+   },
+   {
+    "code": "S5",
+    "name": "Befana sale scende",
+    "file": "S5_befana_sale_scende.gif",
+    "folder": "05_Befana",
+    "frames": 43,
+    "secs": 4.3
+   },
+   {
+    "code": "S6",
+    "name": "Buone feste",
+    "file": "S6_buone_feste.gif",
+    "folder": "05_Befana",
+    "frames": 48,
+    "secs": 4.8
+   }
+  ]
+ },
+ {
+  "folder": "06_Decorazioni_inverno",
+  "label": "Decorazioni inverno",
+  "items": [
+   {
+    "code": "C06",
+    "name": "Bastoncino zucchero",
+    "file": "C06_bastoncino_zucchero.gif",
+    "folder": "06_Decorazioni_inverno",
+    "frames": 24,
+    "secs": 2.4
+   },
+   {
+    "code": "C07",
+    "name": "Pallina che oscilla",
+    "file": "C07_pallina_che_oscilla.gif",
+    "folder": "06_Decorazioni_inverno",
+    "frames": 32,
+    "secs": 3.2
+   },
+   {
+    "code": "C08",
+    "name": "Rudolph naso rosso",
+    "file": "C08_rudolph_naso_rosso.gif",
+    "folder": "06_Decorazioni_inverno",
+    "frames": 24,
+    "secs": 2.9
+   },
+   {
+    "code": "C10",
+    "name": "Fiocco di neve",
+    "file": "C10_fiocco_di_neve.gif",
+    "folder": "06_Decorazioni_inverno",
+    "frames": 28,
+    "secs": 2.8
+   },
+   {
+    "code": "C11",
+    "name": "Pioggia di luci",
+    "file": "C11_pioggia_di_luci.gif",
+    "folder": "06_Decorazioni_inverno",
+    "frames": 40,
+    "secs": 3.2
+   },
+   {
+    "code": "N01",
+    "name": "Candela",
+    "file": "N01_candela.gif",
+    "folder": "06_Decorazioni_inverno",
+    "frames": 24,
+    "secs": 2.4
+   },
+   {
+    "code": "N02",
+    "name": "Campana din don",
+    "file": "N02_campana_din_don.gif",
+    "folder": "06_Decorazioni_inverno",
+    "frames": 30,
+    "secs": 3.3
+   },
+   {
+    "code": "N03",
+    "name": "Stella grande raggi",
+    "file": "N03_stella_grande_raggi.gif",
+    "folder": "06_Decorazioni_inverno",
+    "frames": 24,
+    "secs": 2.4
+   },
+   {
+    "code": "N04",
+    "name": "Ghirlanda luci",
+    "file": "N04_ghirlanda_luci.gif",
+    "folder": "06_Decorazioni_inverno",
+    "frames": 28,
+    "secs": 3.1
+   },
+   {
+    "code": "N05",
+    "name": "Omino pan di zenzero",
+    "file": "N05_omino_pan_di_zenzero.gif",
+    "folder": "06_Decorazioni_inverno",
+    "frames": 24,
+    "secs": 2.9
+   },
+   {
+    "code": "N06",
+    "name": "Tazza cioccolata",
+    "file": "N06_tazza_cioccolata.gif",
+    "folder": "06_Decorazioni_inverno",
+    "frames": 24,
+    "secs": 2.6
+   },
+   {
+    "code": "N07",
+    "name": "Caminetto acceso",
+    "file": "N07_caminetto_acceso.gif",
+    "folder": "06_Decorazioni_inverno",
+    "frames": 24,
+    "secs": 2.4
+   },
+   {
+    "code": "N08",
+    "name": "Festoni lampadine",
+    "file": "N08_festoni_lampadine.gif",
+    "folder": "06_Decorazioni_inverno",
+    "frames": 24,
+    "secs": 2.9
+   },
+   {
+    "code": "V08",
+    "name": "Pupazzo neve",
+    "file": "V08_pupazzo_neve.gif",
+    "folder": "06_Decorazioni_inverno",
+    "frames": 32,
+    "secs": 3.8
+   },
+   {
+    "code": "V09",
+    "name": "Stella cometa",
+    "file": "V09_stella_cometa.gif",
+    "folder": "06_Decorazioni_inverno",
+    "frames": 47,
+    "secs": 4.2
+   },
+   {
+    "code": "V10",
+    "name": "Regali torre",
+    "file": "V10_regali_torre.gif",
+    "folder": "06_Decorazioni_inverno",
+    "frames": 48,
+    "secs": 4.8
+   },
+   {
+    "code": "V11",
+    "name": "Slitta e luna",
+    "file": "V11_slitta_e_luna.gif",
+    "folder": "06_Decorazioni_inverno",
+    "frames": 42,
+    "secs": 3.8
+   }
+  ]
+ },
+ {
+  "folder": "07_Sequenze_lunghe",
+  "label": "Sequenze lunghe",
+  "items": [
+   {
+    "code": "L01",
+    "name": "Babbo natale fuochi 2027 lunga",
+    "file": "L01_babbo_natale_fuochi_2027_lunga.gif",
+    "folder": "07_Sequenze_lunghe",
+    "frames": 39,
+    "secs": 12.2
+   }
+  ]
+ },
+ {
+  "folder": "08_Combo_Natale",
+  "label": "Combo Natale",
+  "items": [
+   {
+    "code": "K01",
+    "name": "Babbo albero pupazzo",
+    "file": "K01_babbo_albero_pupazzo.gif",
+    "folder": "08_Combo_Natale",
+    "frames": 48,
+    "secs": 6.7
+   },
+   {
+    "code": "K02",
+    "name": "Albero si accende babbo slitta",
+    "file": "K02_albero_si_accende_babbo_slitta.gif",
+    "folder": "08_Combo_Natale",
+    "frames": 47,
+    "secs": 6.6
+   },
+   {
+    "code": "K03",
+    "name": "Fiocco pallina albero neve",
+    "file": "K03_fiocco_pallina_albero_neve.gif",
+    "folder": "08_Combo_Natale",
+    "frames": 48,
+    "secs": 6.7
+   },
+   {
+    "code": "K04",
+    "name": "Babbo sale rudolph albero arcobaleno",
+    "file": "K04_babbo_sale_rudolph_albero_arcobaleno.gif",
+    "folder": "08_Combo_Natale",
+    "frames": 48,
+    "secs": 6.7
+   },
+   {
+    "code": "K05",
+    "name": "Notte cometa slitta albero",
+    "file": "K05_notte_cometa_slitta_albero.gif",
+    "folder": "08_Combo_Natale",
+    "frames": 48,
+    "secs": 6.7
+   },
+   {
+    "code": "K06",
+    "name": "Regali bastoncino albero festone",
+    "file": "K06_regali_bastoncino_albero_festone.gif",
+    "folder": "08_Combo_Natale",
+    "frames": 48,
+    "secs": 6.7
+   },
+   {
+    "code": "K07",
+    "name": "Giro veloce 5 scene",
+    "file": "K07_giro_veloce_5_scene.gif",
+    "folder": "08_Combo_Natale",
+    "frames": 47,
+    "secs": 5.2
+   }
+  ]
+ }
+]

@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Animazioni LED 16×64</title>
+<meta name="description" content="Catalogo di animazioni natalizie in GIF per una rete LED 16×64 pixel appesa in verticale.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #0b0d12;
+  --panel: #141822;
+  --line: #232a38;
+  --text: #e9ecf2;
+  --muted: #8d95a7;
+  --accent: #ffbe1a;
+  --red: #ff3b3b;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0; background: var(--bg); color: var(--text);
+  font: 16px/1.5 "Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+.wrap { max-width: 1200px; margin: 0 auto; padding: 0 16px; }
+header { padding: 40px 0 18px; }
+h1 { font-size: clamp(28px, 5vw, 44px); line-height: 1.1; margin: 0 0 10px; letter-spacing: -0.01em; }
+h1 .dot { color: var(--red); }
+h1 .dot2 { color: var(--accent); }
+.lead { color: var(--muted); max-width: 720px; margin: 0; }
+.lead b { color: var(--text); font-weight: 600; }
+nav { position: sticky; top: 0; z-index: 5; background: rgba(11, 13, 18, .92); backdrop-filter: blur(6px);
+  border-bottom: 1px solid var(--line); }
+.chips { display: flex; gap: 8px; overflow-x: auto; padding: 12px 0; scrollbar-width: none; }
+.chip { flex: none; text-decoration: none; color: var(--text); background: var(--panel); border: 1px solid var(--line);
+  padding: 6px 12px; border-radius: 999px; font-size: 14px; white-space: nowrap; }
+.chip span { color: var(--accent); margin-left: 4px; }
+.chip:hover { border-color: var(--accent); }
+section { padding: 28px 0 8px; scroll-margin-top: 64px; }
+h2 { font-size: 22px; margin: 0 0 14px; display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+h2 small { font-size: 13px; color: var(--muted); font-weight: 400; font-family: ui-monospace, monospace; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(100px, 1fr)); gap: 14px; }
+.card { margin: 0; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; overflow: hidden;
+  display: flex; flex-direction: column; }
+.pv { all: unset; cursor: zoom-in; display: block; background: #000; padding: 10px 0; text-align: center; }
+.pv img { width: 64px; height: auto; image-rendering: auto; display: inline-block; }
+.pv:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+figcaption { padding: 8px 10px 10px; display: flex; flex-direction: column; gap: 2px; font-size: 13px; }
+figcaption b { font-family: ui-monospace, "SF Mono", monospace; color: var(--accent); font-size: 14px; }
+.nm { line-height: 1.25; }
+.meta { color: var(--muted); font-size: 12px; }
+.dl { margin-top: 6px; color: var(--text); font-size: 12px; text-decoration: none; border: 1px solid var(--line);
+  border-radius: 8px; padding: 4px 8px; text-align: center; }
+.dl:hover { border-color: var(--accent); color: var(--accent); }
+.note { color: var(--muted); font-size: 14px; border-top: 1px solid var(--line); margin-top: 36px; padding: 18px 0 40px; }
+.note a { color: var(--text); }
+dialog { border: 1px solid var(--line); background: var(--panel); color: var(--text); border-radius: 14px;
+  padding: 18px; max-width: 92vw; }
+dialog::backdrop { background: rgba(0, 0, 0, .8); }
+dialog img { display: block; height: min(70vh, 640px); width: auto; margin: 0 auto 12px; background: #000; }
+dialog .row { display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+dialog button { background: none; color: var(--text); border: 1px solid var(--line); border-radius: 8px;
+  padding: 6px 12px; font: inherit; cursor: pointer; }
+@media (min-width: 700px) {
+  .grid { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); }
+  .pv img { width: 88px; }
+}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <h1>Animazioni LED <span class="dot">16</span>×<span class="dot2">64</span></h1>
+  <p class="lead">{{TOTAL}} GIF natalizie per una rete LED da <b>16×64 pixel</b> (1,6 × 6,4 m) appesa in verticale.
+  Le anteprime mostrano l'animazione come appare sulla rete; i file da scaricare sono <b>già ruotati di 90°</b>
+  per l'app che li carica e hanno al massimo 48 fotogrammi.</p>
+</header>
+<nav><div class="wrap chips">
+{{NAV}}
+</div></nav>
+<main class="wrap">
+{{SECTIONS}}
+<p class="note">Tocca un'anteprima per ingrandirla. Il codice (es. <b>A04</b>) è lo stesso del nome del file.
+Generate con script Python: <a href="https://github.com/federicodiluca/led-matrix-animation">sorgenti su GitHub</a>
+· <a href="https://federicodiluca.com">federicodiluca.com</a></p>
+</main>
+<dialog id="dlg">
+  <img id="dlgimg" alt="">
+  <div class="row"><div><b id="dlgcode" style="color:var(--accent);font-family:ui-monospace,monospace"></b>
+  <span id="dlgname"></span></div><button id="dlgclose">Chiudi</button></div>
+</dialog>
+<script>
+(function () {
+  var dlg = document.getElementById('dlg');
+  if (!dlg || typeof dlg.showModal !== 'function') return;
+  document.querySelectorAll('.card .pv').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var card = b.closest('.card');
+      document.getElementById('dlgimg').src = b.querySelector('img').src;
+      document.getElementById('dlgcode').textContent = card.dataset.code;
+      document.getElementById('dlgname').textContent = ' ' + card.querySelector('.nm').textContent;
+      dlg.showModal();
+    });
+  });
+  document.getElementById('dlgclose').addEventListener('click', function () { dlg.close(); });
+  dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close(); });
+})();
+</script>
+</body>
+</html>
