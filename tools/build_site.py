@@ -159,8 +159,8 @@ def main():
     cats, best = [], {}
     for folder in sorted(os.listdir(GIF_DIR)):
         fdir = os.path.join(GIF_DIR, folder)
-        if not os.path.isdir(fdir):
-            continue
+        if not os.path.isdir(fdir) or folder.startswith(("_", ".")):
+            continue                     # le cartelle che iniziano con _ sono private: mai sul sito
         items = []
         for fn in sorted(os.listdir(fdir)):
             if not fn.lower().endswith(".gif") or fn.startswith("_"):

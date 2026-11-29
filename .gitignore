@@ -1,0 +1,3 @@
+# Cartelle private: restano solo in locale e su Drive, mai sul sito
+gif/_*/
+__pycache__/
