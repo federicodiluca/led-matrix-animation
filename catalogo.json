@@ -326,6 +326,20 @@
   ]
  },
  {
+  "folder": "07_Sequenze_lunghe",
+  "label": "Sequenze lunghe",
+  "items": [
+   {
+    "code": "L02",
+    "name": "Natale lunga",
+    "file": "L02_natale_lunga.gif",
+    "folder": "07_Sequenze_lunghe",
+    "frames": 46,
+    "secs": 17.0
+   }
+  ]
+ },
+ {
   "folder": "08_Combo_Natale",
   "label": "Combo Natale",
   "items": [
