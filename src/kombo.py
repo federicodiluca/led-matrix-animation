@@ -5,7 +5,7 @@ import os
 import sys
 import random
 from PIL import Image
-import vled, cled, bled, tled, nled, gled, gifw
+import vled, cled, bled, tled, nled, gled, bell2, gifw
 from vled import Frame, W, H
 
 MAXF = 48
@@ -45,7 +45,7 @@ def sc(key):
             'cometa': vled.scene_cometa, 'bastoncino': cled.c06, 'pallina': cled.c07, 'rudolph': cled.c08,
             'fiocco': cled.c10,  'pioggia': cled.c11, 'camino': cled.c05,
             'candela': nled.n01, 'caminetto': nled.n07, 'tazza': nled.n06, 'ghirlanda': nled.n04,
-            'campana': nled.n02, 'stella': nled.n03,
+            'campana': nled.n02, 'campana_regali': bell2.n16, 'campana_babbo': bell2.n17, 'campana_candela': bell2.n18, 'stella': nled.n03,
         }[key]()[0]
     return S[key]
 
@@ -138,6 +138,33 @@ def k16():   # stella cometa (V09) -> albero al vento (A05)
 def k17():   # candela (N01) -> regali grandi che si impilano (V10)
     return combo2(sub(sc('candela'), 20), sub(sc('regali'), 20, 0, 46))
 
+def k18():   # regali che si impilano -> bastoncino di zucchero
+    return combo2(sub(sc('regali'), 20, 0, 46), sub(sc('bastoncino'), 20))
+
+
+def k19():   # campana e regali -> pallina che oscilla
+    return combo2(sub(sc('campana_regali'), 20), sub(sc('pallina'), 20))
+
+
+def k20():   # campana e regali -> slitta e luna
+    return combo2(sub(sc('campana_regali'), 20), sub(sc('slitta'), 20))
+
+
+def k21():   # campana e Babbo -> pallina
+    return combo2(sub(sc('campana_babbo'), 20), sub(sc('pallina'), 20))
+
+
+def k22():   # campana e Babbo -> slitta e luna
+    return combo2(sub(sc('campana_babbo'), 20), sub(sc('slitta'), 20))
+
+
+def k23():   # campana e candela -> pallina
+    return combo2(sub(sc('campana_candela'), 20), sub(sc('pallina'), 20))
+
+
+def k24():   # campana e candela -> slitta e luna
+    return combo2(sub(sc('campana_candela'), 20), sub(sc('slitta'), 20))
+
 COMBO_NATALE = [
     ("K01_babbo_testone_albero", k01),
     ("K02_albero_si_costruisce_babbo_saluta", k02),
@@ -152,6 +179,13 @@ COMBO_NATALE = [
     ("K15_stella_albero_vento", k15),
     ("K16_cometa_albero_vento", k16),
     ("K17_candela_regali", k17),
+    ("K18_regali_bastoncino", k18),
+    ("K19_campana_regali_pallina", k19),
+    ("K20_campana_regali_slitta", k20),
+    ("K21_campana_babbo_pallina", k21),
+    ("K22_campana_babbo_slitta", k22),
+    ("K23_campana_candela_pallina", k23),
+    ("K24_campana_candela_slitta", k24),
 ]
 
 

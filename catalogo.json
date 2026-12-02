@@ -34,14 +34,6 @@
     "folder": "01_Babbo_Natale",
     "frames": 44,
     "secs": 4.8
-   },
-   {
-    "code": "V05",
-    "name": "Babbo saluta",
-    "file": "V05_babbo_saluta.gif",
-    "folder": "01_Babbo_Natale",
-    "frames": 28,
-    "secs": 3.4
    }
   ]
  },
@@ -74,14 +66,6 @@
     "secs": 4.4
    },
    {
-    "code": "A04",
-    "name": "Albero arcobaleno",
-    "file": "A04_albero_arcobaleno.gif",
-    "folder": "02_Alberi",
-    "frames": 32,
-    "secs": 2.6
-   },
-   {
     "code": "A05",
     "name": "Albero nel vento",
     "file": "A05_albero_nel_vento.gif",
@@ -104,52 +88,6 @@
     "folder": "02_Alberi",
     "frames": 40,
     "secs": 4.4
-   },
-   {
-    "code": "V04",
-    "name": "Albero grande",
-    "file": "V04_albero_grande.gif",
-    "folder": "02_Alberi",
-    "frames": 24,
-    "secs": 2.9
-   }
-  ]
- },
- {
-  "folder": "03_Scritte_Natale",
-  "label": "Scritte Natale",
-  "items": [
-   {
-    "code": "C13",
-    "name": "Auguri che cadono",
-    "file": "C13_auguri_che_cadono.gif",
-    "folder": "03_Scritte_Natale",
-    "frames": 48,
-    "secs": 4.8
-   },
-   {
-    "code": "S2",
-    "name": "Buon natale",
-    "file": "S2_buon_natale.gif",
-    "folder": "03_Scritte_Natale",
-    "frames": 44,
-    "secs": 4.4
-   },
-   {
-    "code": "V06",
-    "name": "Auguri",
-    "file": "V06_auguri.gif",
-    "folder": "03_Scritte_Natale",
-    "frames": 30,
-    "secs": 3.0
-   },
-   {
-    "code": "V07",
-    "name": "Buon natale",
-    "file": "V07_buon_natale.gif",
-    "folder": "03_Scritte_Natale",
-    "frames": 46,
-    "secs": 4.6
    }
   ]
  },
@@ -266,22 +204,6 @@
     "secs": 2.9
    },
    {
-    "code": "C10",
-    "name": "Fiocco di neve",
-    "file": "C10_fiocco_di_neve.gif",
-    "folder": "06_Decorazioni_inverno",
-    "frames": 28,
-    "secs": 2.8
-   },
-   {
-    "code": "C11",
-    "name": "Pioggia di luci",
-    "file": "C11_pioggia_di_luci.gif",
-    "folder": "06_Decorazioni_inverno",
-    "frames": 40,
-    "secs": 3.2
-   },
-   {
     "code": "N01",
     "name": "Candela",
     "file": "N01_candela.gif",
@@ -314,22 +236,6 @@
     "secs": 3.1
    },
    {
-    "code": "N05",
-    "name": "Omino pan di zenzero",
-    "file": "N05_omino_pan_di_zenzero.gif",
-    "folder": "06_Decorazioni_inverno",
-    "frames": 24,
-    "secs": 2.9
-   },
-   {
-    "code": "N06",
-    "name": "Tazza cioccolata",
-    "file": "N06_tazza_cioccolata.gif",
-    "folder": "06_Decorazioni_inverno",
-    "frames": 24,
-    "secs": 2.6
-   },
-   {
     "code": "N07",
     "name": "Caminetto acceso",
     "file": "N07_caminetto_acceso.gif",
@@ -338,12 +244,60 @@
     "secs": 2.4
    },
    {
-    "code": "N08",
-    "name": "Festoni lampadine",
-    "file": "N08_festoni_lampadine.gif",
+    "code": "N12",
+    "name": "Candela crema",
+    "file": "N12_candela_crema.gif",
     "folder": "06_Decorazioni_inverno",
     "frames": 24,
-    "secs": 2.9
+    "secs": 2.4
+   },
+   {
+    "code": "N13",
+    "name": "Candela blu",
+    "file": "N13_candela_blu.gif",
+    "folder": "06_Decorazioni_inverno",
+    "frames": 24,
+    "secs": 2.4
+   },
+   {
+    "code": "N14",
+    "name": "Candela verde",
+    "file": "N14_candela_verde.gif",
+    "folder": "06_Decorazioni_inverno",
+    "frames": 24,
+    "secs": 2.4
+   },
+   {
+    "code": "N15",
+    "name": "Candela oro",
+    "file": "N15_candela_oro.gif",
+    "folder": "06_Decorazioni_inverno",
+    "frames": 24,
+    "secs": 2.4
+   },
+   {
+    "code": "N16",
+    "name": "Campana e regali",
+    "file": "N16_campana_e_regali.gif",
+    "folder": "06_Decorazioni_inverno",
+    "frames": 30,
+    "secs": 3.3
+   },
+   {
+    "code": "N17",
+    "name": "Campana e babbo",
+    "file": "N17_campana_e_babbo.gif",
+    "folder": "06_Decorazioni_inverno",
+    "frames": 30,
+    "secs": 3.3
+   },
+   {
+    "code": "N18",
+    "name": "Campana e candela",
+    "file": "N18_campana_e_candela.gif",
+    "folder": "06_Decorazioni_inverno",
+    "frames": 30,
+    "secs": 3.3
    },
    {
     "code": "V08",
@@ -352,14 +306,6 @@
     "folder": "06_Decorazioni_inverno",
     "frames": 32,
     "secs": 3.8
-   },
-   {
-    "code": "V09",
-    "name": "Stella cometa",
-    "file": "V09_stella_cometa.gif",
-    "folder": "06_Decorazioni_inverno",
-    "frames": 47,
-    "secs": 4.2
    },
    {
     "code": "V10",
@@ -376,20 +322,6 @@
     "folder": "06_Decorazioni_inverno",
     "frames": 42,
     "secs": 3.8
-   }
-  ]
- },
- {
-  "folder": "07_Sequenze_lunghe",
-  "label": "Sequenze lunghe",
-  "items": [
-   {
-    "code": "L01",
-    "name": "Babbo natale fuochi 2027 lunga",
-    "file": "L01_babbo_natale_fuochi_2027_lunga.gif",
-    "folder": "07_Sequenze_lunghe",
-    "frames": 39,
-    "secs": 12.2
    }
   ]
  },
@@ -417,14 +349,6 @@
     "code": "K03",
     "name": "Pupazzo albero neve",
     "file": "K03_pupazzo_albero_neve.gif",
-    "folder": "08_Combo_Natale",
-    "frames": 44,
-    "secs": 5.7
-   },
-   {
-    "code": "K05",
-    "name": "Cometa candela",
-    "file": "K05_cometa_candela.gif",
     "folder": "08_Combo_Natale",
     "frames": 44,
     "secs": 5.7
@@ -486,17 +410,65 @@
     "secs": 5.7
    },
    {
-    "code": "K16",
-    "name": "Cometa albero vento",
-    "file": "K16_cometa_albero_vento.gif",
+    "code": "K17",
+    "name": "Candela regali",
+    "file": "K17_candela_regali.gif",
     "folder": "08_Combo_Natale",
     "frames": 44,
     "secs": 5.7
    },
    {
-    "code": "K17",
-    "name": "Candela regali",
-    "file": "K17_candela_regali.gif",
+    "code": "K18",
+    "name": "Regali bastoncino",
+    "file": "K18_regali_bastoncino.gif",
+    "folder": "08_Combo_Natale",
+    "frames": 44,
+    "secs": 5.7
+   },
+   {
+    "code": "K19",
+    "name": "Campana regali pallina",
+    "file": "K19_campana_regali_pallina.gif",
+    "folder": "08_Combo_Natale",
+    "frames": 44,
+    "secs": 5.7
+   },
+   {
+    "code": "K20",
+    "name": "Campana regali slitta",
+    "file": "K20_campana_regali_slitta.gif",
+    "folder": "08_Combo_Natale",
+    "frames": 44,
+    "secs": 5.7
+   },
+   {
+    "code": "K21",
+    "name": "Campana babbo pallina",
+    "file": "K21_campana_babbo_pallina.gif",
+    "folder": "08_Combo_Natale",
+    "frames": 44,
+    "secs": 5.7
+   },
+   {
+    "code": "K22",
+    "name": "Campana babbo slitta",
+    "file": "K22_campana_babbo_slitta.gif",
+    "folder": "08_Combo_Natale",
+    "frames": 44,
+    "secs": 5.7
+   },
+   {
+    "code": "K23",
+    "name": "Campana candela pallina",
+    "file": "K23_campana_candela_pallina.gif",
+    "folder": "08_Combo_Natale",
+    "frames": 44,
+    "secs": 5.7
+   },
+   {
+    "code": "K24",
+    "name": "Campana candela slitta",
+    "file": "K24_campana_candela_slitta.gif",
     "folder": "08_Combo_Natale",
     "frames": 44,
     "secs": 5.7
