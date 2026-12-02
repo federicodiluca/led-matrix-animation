@@ -422,14 +422,6 @@
     "secs": 5.7
    },
    {
-    "code": "K04",
-    "name": "Rudolph albero arcobaleno",
-    "file": "K04_rudolph_albero_arcobaleno.gif",
-    "folder": "08_Combo_Natale",
-    "frames": 44,
-    "secs": 5.7
-   },
-   {
     "code": "K05",
     "name": "Cometa candela",
     "file": "K05_cometa_candela.gif",
@@ -438,25 +430,73 @@
     "secs": 5.7
    },
    {
-    "code": "K06",
-    "name": "Regali albero festone",
-    "file": "K06_regali_albero_festone.gif",
-    "folder": "08_Combo_Natale",
-    "frames": 44,
-    "secs": 5.7
-   },
-   {
-    "code": "K07",
-    "name": "Caminetto cioccolata",
-    "file": "K07_caminetto_cioccolata.gif",
-    "folder": "08_Combo_Natale",
-    "frames": 44,
-    "secs": 5.7
-   },
-   {
     "code": "K08",
     "name": "Albero festone pallina",
     "file": "K08_albero_festone_pallina.gif",
+    "folder": "08_Combo_Natale",
+    "frames": 44,
+    "secs": 5.7
+   },
+   {
+    "code": "K09",
+    "name": "Rudolph albero festone",
+    "file": "K09_rudolph_albero_festone.gif",
+    "folder": "08_Combo_Natale",
+    "frames": 44,
+    "secs": 5.7
+   },
+   {
+    "code": "K10",
+    "name": "Rudolph albero vento",
+    "file": "K10_rudolph_albero_vento.gif",
+    "folder": "08_Combo_Natale",
+    "frames": 44,
+    "secs": 5.7
+   },
+   {
+    "code": "K11",
+    "name": "Bastoncino befana feste",
+    "file": "K11_bastoncino_befana_feste.gif",
+    "folder": "08_Combo_Natale",
+    "frames": 44,
+    "secs": 5.7
+   },
+   {
+    "code": "K12",
+    "name": "Campana albero festone",
+    "file": "K12_campana_albero_festone.gif",
+    "folder": "08_Combo_Natale",
+    "frames": 44,
+    "secs": 5.7
+   },
+   {
+    "code": "K13",
+    "name": "Albero festone slitta luna",
+    "file": "K13_albero_festone_slitta_luna.gif",
+    "folder": "08_Combo_Natale",
+    "frames": 44,
+    "secs": 5.7
+   },
+   {
+    "code": "K14",
+    "name": "Albero festone stella",
+    "file": "K14_albero_festone_stella.gif",
+    "folder": "08_Combo_Natale",
+    "frames": 44,
+    "secs": 5.7
+   },
+   {
+    "code": "K15",
+    "name": "Stella albero vento",
+    "file": "K15_stella_albero_vento.gif",
+    "folder": "08_Combo_Natale",
+    "frames": 44,
+    "secs": 5.7
+   },
+   {
+    "code": "K16",
+    "name": "Cometa albero vento",
+    "file": "K16_cometa_albero_vento.gif",
     "folder": "08_Combo_Natale",
     "frames": 44,
     "secs": 5.7

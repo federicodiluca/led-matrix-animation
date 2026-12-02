@@ -43,7 +43,7 @@ def sc(key):
             'albero_arcob': tled.a4, 'albero_vento': tled.a5, 'albero_contorno': tled.a7, 'albero_neve': tled.a8,
             'pupazzo': vled.scene_pupazzo, 'regali': gled.v10, 'slitta': vled.scene_luna_slitta,
             'cometa': vled.scene_cometa, 'bastoncino': cled.c06, 'pallina': cled.c07, 'rudolph': cled.c08,
-            'fiocco': cled.c10, 'pioggia': cled.c11, 'camino': cled.c05,
+            'fiocco': cled.c10, 'befana_feste': cled.c02, 'pioggia': cled.c11, 'camino': cled.c05,
             'candela': nled.n01, 'caminetto': nled.n07, 'tazza': nled.n06, 'ghirlanda': nled.n04,
             'campana': nled.n02, 'stella': nled.n03,
         }[key]()[0]
@@ -107,15 +107,52 @@ def k08():   # albero col festone (A02) -> pallina che oscilla (C07)
     return combo2(sub(sc('albero_spirale'), 20), sub(sc('pallina'), 20))
 
 
+def k09():   # Rudolph -> albero col festone (A02)
+    return combo2(sub(sc('rudolph'), 20), sub(sc('albero_spirale'), 20))
+
+
+def k10():   # Rudolph -> albero al vento (A05)
+    return combo2(sub(sc('rudolph'), 20), sub(sc('albero_vento'), 20))
+
+
+def k11():   # bastoncino di zucchero (C06) -> Befana in cima con FESTE (C02)
+    return combo2(sub(sc('bastoncino'), 20), sub(sc('befana_feste'), 20))
+
+
+def k12():   # campana DIN DON (N02) -> albero col festone (A02)
+    return combo2(sub(sc('campana'), 20), sub(sc('albero_spirale'), 20))
+
+
+def k13():   # albero col festone (A02) -> slitta e luna (V11)
+    return combo2(sub(sc('albero_spirale'), 20), sub(sc('slitta'), 20))
+
+
+def k14():   # albero col festone (A02) -> stella grande (N03)
+    return combo2(sub(sc('albero_spirale'), 20), sub(sc('stella'), 20))
+
+
+def k15():   # stella grande (N03) -> albero al vento (A05)
+    return combo2(sub(sc('stella'), 20), sub(sc('albero_vento'), 20))
+
+
+def k16():   # stella cometa (V09) -> albero al vento (A05)
+    return combo2(sub(sc('cometa'), 20, 0, 42), sub(sc('albero_vento'), 20))
+
+
 COMBO_NATALE = [
     ("K01_babbo_testone_albero", k01),
     ("K02_albero_si_costruisce_babbo_saluta", k02),
     ("K03_pupazzo_albero_neve", k03),
-    ("K04_rudolph_albero_arcobaleno", k04),
     ("K05_cometa_candela", k05),
-    ("K06_regali_albero_festone", k06),
-    ("K07_caminetto_cioccolata", k07),
     ("K08_albero_festone_pallina", k08),
+    ("K09_rudolph_albero_festone", k09),
+    ("K10_rudolph_albero_vento", k10),
+    ("K11_bastoncino_befana_feste", k11),
+    ("K12_campana_albero_festone", k12),
+    ("K13_albero_festone_slitta_luna", k13),
+    ("K14_albero_festone_stella", k14),
+    ("K15_stella_albero_vento", k15),
+    ("K16_cometa_albero_vento", k16),
 ]
 
 
