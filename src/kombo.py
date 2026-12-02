@@ -135,6 +135,9 @@ def k16():   # stella cometa (V09) -> albero al vento (A05)
     return combo2(sub(sc('cometa'), 20, 0, 42), sub(sc('albero_vento'), 20))
 
 
+def k17():   # candela (N01) -> regali grandi che si impilano (V10)
+    return combo2(sub(sc('candela'), 20), sub(sc('regali'), 20, 0, 46))
+
 COMBO_NATALE = [
     ("K01_babbo_testone_albero", k01),
     ("K02_albero_si_costruisce_babbo_saluta", k02),
@@ -148,6 +151,7 @@ COMBO_NATALE = [
     ("K14_albero_festone_stella", k14),
     ("K15_stella_albero_vento", k15),
     ("K16_cometa_albero_vento", k16),
+    ("K17_candela_regali", k17),
 ]
 
 

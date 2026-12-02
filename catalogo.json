@@ -492,6 +492,14 @@
     "folder": "08_Combo_Natale",
     "frames": 44,
     "secs": 5.7
+   },
+   {
+    "code": "K17",
+    "name": "Candela regali",
+    "file": "K17_candela_regali.gif",
+    "folder": "08_Combo_Natale",
+    "frames": 44,
+    "secs": 5.7
    }
   ]
  }
