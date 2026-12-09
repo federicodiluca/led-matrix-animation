@@ -165,6 +165,9 @@ def k23():   # campana e candela -> pallina
 def k24():   # campana e candela -> slitta e luna
     return combo2(sub(sc('campana_candela'), 20), sub(sc('slitta'), 20))
 
+def k25():   # pallina che oscilla (C07) -> albero al vento (A05)
+    return combo2(sub(sc('pallina'), 20), sub(sc('albero_vento'), 20))
+
 COMBO_NATALE = [
     ("K01_babbo_testone_albero", k01),
     ("K02_albero_si_costruisce_babbo_saluta", k02),
@@ -186,6 +189,7 @@ COMBO_NATALE = [
     ("K22_campana_babbo_slitta", k22),
     ("K23_campana_candela_pallina", k23),
     ("K24_campana_candela_slitta", k24),
+    ("K25_pallina_albero_vento", k25),
 ]
 
 

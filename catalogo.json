@@ -486,6 +486,14 @@
     "folder": "08_Combo_Natale",
     "frames": 44,
     "secs": 5.7
+   },
+   {
+    "code": "K25",
+    "name": "Pallina albero vento",
+    "file": "K25_pallina_albero_vento.gif",
+    "folder": "08_Combo_Natale",
+    "frames": 44,
+    "secs": 5.7
    }
   ]
  }
