@@ -496,5 +496,91 @@
     "secs": 5.7
    }
   ]
+ },
+ {
+  "folder": "09_Nuove_idee",
+  "label": "Nuove idee",
+  "items": [
+   {
+    "code": "D01",
+    "name": "Schiaccianoci marcia",
+    "file": "D01_schiaccianoci_marcia.gif",
+    "folder": "09_Nuove_idee",
+    "frames": 32,
+    "secs": 3.8
+   },
+   {
+    "code": "D02",
+    "name": "Cupola vetro albero",
+    "file": "D02_cupola_vetro_albero.gif",
+    "folder": "09_Nuove_idee",
+    "frames": 36,
+    "secs": 4.0
+   },
+   {
+    "code": "D03",
+    "name": "Lanterna nella neve",
+    "file": "D03_lanterna_nella_neve.gif",
+    "folder": "09_Nuove_idee",
+    "frames": 32,
+    "secs": 3.5
+   },
+   {
+    "code": "D04",
+    "name": "Torre di pinguini",
+    "file": "D04_torre_di_pinguini.gif",
+    "folder": "09_Nuove_idee",
+    "frames": 32,
+    "secs": 3.5
+   },
+   {
+    "code": "D05",
+    "name": "Regalo con orsetto",
+    "file": "D05_regalo_con_orsetto.gif",
+    "folder": "09_Nuove_idee",
+    "frames": 46,
+    "secs": 5.1
+   },
+   {
+    "code": "D06",
+    "name": "Folletto che balla",
+    "file": "D06_folletto_che_balla.gif",
+    "folder": "09_Nuove_idee",
+    "frames": 32,
+    "secs": 3.2
+   },
+   {
+    "code": "D07",
+    "name": "Campanile di notte",
+    "file": "D07_campanile_di_notte.gif",
+    "folder": "09_Nuove_idee",
+    "frames": 40,
+    "secs": 4.4
+   },
+   {
+    "code": "D08",
+    "name": "Stelle di natale",
+    "file": "D08_stelle_di_natale.gif",
+    "folder": "09_Nuove_idee",
+    "frames": 46,
+    "secs": 5.5
+   },
+   {
+    "code": "D09",
+    "name": "Palline che girano",
+    "file": "D09_palline_che_girano.gif",
+    "folder": "09_Nuove_idee",
+    "frames": 32,
+    "secs": 3.5
+   },
+   {
+    "code": "D10",
+    "name": "Angelo che vola",
+    "file": "D10_angelo_che_vola.gif",
+    "folder": "09_Nuove_idee",
+    "frames": 32,
+    "secs": 3.5
+   }
+  ]
  }
 ]
