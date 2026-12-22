@@ -580,6 +580,142 @@
     "folder": "09_Nuove_idee",
     "frames": 32,
     "secs": 3.5
+   },
+   {
+    "code": "D11",
+    "name": "Palline che riempiono",
+    "file": "D11_palline_che_riempiono.gif",
+    "folder": "09_Nuove_idee",
+    "frames": 48,
+    "secs": 4.8
+   },
+   {
+    "code": "D12",
+    "name": "Pallina che rimbalza",
+    "file": "D12_pallina_che_rimbalza.gif",
+    "folder": "09_Nuove_idee",
+    "frames": 48,
+    "secs": 4.3
+   },
+   {
+    "code": "D13",
+    "name": "Tre palline appese",
+    "file": "D13_tre_palline_appese.gif",
+    "folder": "09_Nuove_idee",
+    "frames": 40,
+    "secs": 4.0
+   },
+   {
+    "code": "D14",
+    "name": "Albero di palline",
+    "file": "D14_albero_di_palline.gif",
+    "folder": "09_Nuove_idee",
+    "frames": 48,
+    "secs": 5.3
+   },
+   {
+    "code": "D15",
+    "name": "Albero di nastro che gira",
+    "file": "D15_albero_di_nastro_che_gira.gif",
+    "folder": "09_Nuove_idee",
+    "frames": 36,
+    "secs": 3.2
+   },
+   {
+    "code": "D16",
+    "name": "Albero di zucchero",
+    "file": "D16_albero_di_zucchero.gif",
+    "folder": "09_Nuove_idee",
+    "frames": 24,
+    "secs": 2.2
+   },
+   {
+    "code": "D17",
+    "name": "Bastoncini a cuore",
+    "file": "D17_bastoncini_a_cuore.gif",
+    "folder": "09_Nuove_idee",
+    "frames": 24,
+    "secs": 2.6
+   },
+   {
+    "code": "D18",
+    "name": "Rete pacco regalo",
+    "file": "D18_rete_pacco_regalo.gif",
+    "folder": "09_Nuove_idee",
+    "frames": 48,
+    "secs": 5.3
+   },
+   {
+    "code": "D19",
+    "name": "Albero esce dal regalo",
+    "file": "D19_albero_esce_dal_regalo.gif",
+    "folder": "09_Nuove_idee",
+    "frames": 48,
+    "secs": 5.3
+   },
+   {
+    "code": "D20",
+    "name": "Regali che ballano",
+    "file": "D20_regali_che_ballano.gif",
+    "folder": "09_Nuove_idee",
+    "frames": 32,
+    "secs": 3.2
+   },
+   {
+    "code": "D21",
+    "name": "Tre campane",
+    "file": "D21_tre_campane.gif",
+    "folder": "09_Nuove_idee",
+    "frames": 40,
+    "secs": 4.0
+   },
+   {
+    "code": "D22",
+    "name": "Stelle che girano",
+    "file": "D22_stelle_che_girano.gif",
+    "folder": "09_Nuove_idee",
+    "frames": 32,
+    "secs": 2.9
+   },
+   {
+    "code": "D23",
+    "name": "Mongolfiera di babbo",
+    "file": "D23_mongolfiera_di_babbo.gif",
+    "folder": "09_Nuove_idee",
+    "frames": 40,
+    "secs": 4.4
+   },
+   {
+    "code": "D24",
+    "name": "Babbo incastrato camino",
+    "file": "D24_babbo_incastrato_camino.gif",
+    "folder": "09_Nuove_idee",
+    "frames": 46,
+    "secs": 5.1
+   },
+   {
+    "code": "D25",
+    "name": "Pupazzo si costruisce",
+    "file": "D25_pupazzo_si_costruisce.gif",
+    "folder": "09_Nuove_idee",
+    "frames": 48,
+    "secs": 5.8
+   },
+   {
+    "code": "D26",
+    "name": "Gatto e pallina",
+    "file": "D26_gatto_e_pallina.gif",
+    "folder": "09_Nuove_idee",
+    "frames": 32,
+    "secs": 3.2
+   },
+   {
+    "code": "D27",
+    "name": "Razzo di babbo",
+    "file": "D27_razzo_di_babbo.gif",
+    "folder": "09_Nuove_idee",
+    "frames": 30,
+    "secs": 3.0
    }
   ]
  }
