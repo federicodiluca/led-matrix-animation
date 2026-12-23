@@ -198,6 +198,12 @@ def write(path, frames, delays):
     for k in range(len(frames)):
         assert frames[k].p != frames[(k + 1) % len(frames)].p, (path, k)
     imgs = [f.img().transpose(Image.ROTATE_270) for f in frames]
+    step = 1                                                               # max 256 colori: si arrotondano le sfumature
+    while len(set(c for im in imgs for c in im.getdata())) > 255:
+        step = 4 if step == 1 else step + 2
+        imgs = [f.img().transpose(Image.ROTATE_270).point(lambda v: min(255, int(round(v / float(step))) * step)) for f in frames]
+    for k in range(len(imgs)):
+        assert imgs[k].tobytes() != imgs[(k + 1) % len(imgs)].tobytes(), (path, 'arrotondato', k)
     cols, idx = [], {}
     for im in imgs:
         for c in set(im.getdata()):

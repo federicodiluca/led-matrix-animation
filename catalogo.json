@@ -112,6 +112,78 @@
     "secs": 4.8
    },
    {
+    "code": "E01",
+    "name": "2026 diventa 2027",
+    "file": "E01_2026_diventa_2027.gif",
+    "folder": "04_Capodanno",
+    "frames": 48,
+    "secs": 5.3
+   },
+   {
+    "code": "E02",
+    "name": "Fuochi grandi",
+    "file": "E02_fuochi_grandi.gif",
+    "folder": "04_Capodanno",
+    "frames": 48,
+    "secs": 4.3
+   },
+   {
+    "code": "E03",
+    "name": "Brindisi",
+    "file": "E03_brindisi.gif",
+    "folder": "04_Capodanno",
+    "frames": 32,
+    "secs": 3.2
+   },
+   {
+    "code": "E04",
+    "name": "Clessidra che si gira",
+    "file": "E04_clessidra_che_si_gira.gif",
+    "folder": "04_Capodanno",
+    "frames": 48,
+    "secs": 5.3
+   },
+   {
+    "code": "E05",
+    "name": "Conto rovescia gigante",
+    "file": "E05_conto_rovescia_gigante.gif",
+    "folder": "04_Capodanno",
+    "frames": 48,
+    "secs": 6.2
+   },
+   {
+    "code": "E06",
+    "name": "Palla da discoteca",
+    "file": "E06_palla_da_discoteca.gif",
+    "folder": "04_Capodanno",
+    "frames": 40,
+    "secs": 3.6
+   },
+   {
+    "code": "E07",
+    "name": "Calice che si riempie",
+    "file": "E07_calice_che_si_riempie.gif",
+    "folder": "04_Capodanno",
+    "frames": 48,
+    "secs": 4.8
+   },
+   {
+    "code": "E08",
+    "name": "Fontana di scintille",
+    "file": "E08_fontana_di_scintille.gif",
+    "folder": "04_Capodanno",
+    "frames": 40,
+    "secs": 3.6
+   },
+   {
+    "code": "E09",
+    "name": "Auguri grande",
+    "file": "E09_auguri_grande.gif",
+    "folder": "04_Capodanno",
+    "frames": 44,
+    "secs": 4.8
+   },
+   {
     "code": "N10",
     "name": "Spumante stappa",
     "file": "N10_spumante_stappa.gif",
@@ -156,6 +228,78 @@
     "folder": "05_Befana",
     "frames": 48,
     "secs": 4.8
+   },
+   {
+    "code": "F01",
+    "name": "Befana saluta e ride",
+    "file": "F01_befana_saluta_e_ride.gif",
+    "folder": "05_Befana",
+    "frames": 32,
+    "secs": 3.5
+   },
+   {
+    "code": "F02",
+    "name": "Befana e la luna",
+    "file": "F02_befana_e_la_luna.gif",
+    "folder": "05_Befana",
+    "frames": 48,
+    "secs": 4.3
+   },
+   {
+    "code": "F03",
+    "name": "Calza lecca lecca o carbone",
+    "file": "F03_calza_lecca_lecca_o_carbone.gif",
+    "folder": "05_Befana",
+    "frames": 48,
+    "secs": 5.3
+   },
+   {
+    "code": "F04",
+    "name": "Lecca lecca giganti",
+    "file": "F04_lecca_lecca_giganti.gif",
+    "folder": "05_Befana",
+    "frames": 24,
+    "secs": 2.2
+   },
+   {
+    "code": "F05",
+    "name": "Pioggia di dolci",
+    "file": "F05_pioggia_di_dolci.gif",
+    "folder": "05_Befana",
+    "frames": 48,
+    "secs": 4.8
+   },
+   {
+    "code": "F06",
+    "name": "Scopa spazza le feste",
+    "file": "F06_scopa_spazza_le_feste.gif",
+    "folder": "05_Befana",
+    "frames": 48,
+    "secs": 4.3
+   },
+   {
+    "code": "F07",
+    "name": "Tre calze appese",
+    "file": "F07_tre_calze_appese.gif",
+    "folder": "05_Befana",
+    "frames": 40,
+    "secs": 4.0
+   },
+   {
+    "code": "F08",
+    "name": "Re magi e stella",
+    "file": "F08_re_magi_e_stella.gif",
+    "folder": "05_Befana",
+    "frames": 40,
+    "secs": 4.4
+   },
+   {
+    "code": "F09",
+    "name": "Befana razzo",
+    "file": "F09_befana_razzo.gif",
+    "folder": "05_Befana",
+    "frames": 30,
+    "secs": 3.0
    },
    {
     "code": "S5",
