@@ -638,6 +638,30 @@
     "folder": "08_Combo_Natale",
     "frames": 44,
     "secs": 5.7
+   },
+   {
+    "code": "K26",
+    "name": "Pupazzo albero di nastro",
+    "file": "K26_pupazzo_albero_di_nastro.gif",
+    "folder": "08_Combo_Natale",
+    "frames": 48,
+    "secs": 5.8
+   },
+   {
+    "code": "K27",
+    "name": "Pallina rimbalza schiaccianoci",
+    "file": "K27_pallina_rimbalza_schiaccianoci.gif",
+    "folder": "08_Combo_Natale",
+    "frames": 48,
+    "secs": 4.8
+   },
+   {
+    "code": "K28",
+    "name": "Lanterna palline appese",
+    "file": "K28_lanterna_palline_appese.gif",
+    "folder": "08_Combo_Natale",
+    "frames": 48,
+    "secs": 5.3
    }
   ]
  },
@@ -860,6 +884,36 @@
     "folder": "09_Nuove_idee",
     "frames": 30,
     "secs": 3.0
+   }
+  ]
+ },
+ {
+  "folder": "10_Combo_Capodanno",
+  "label": "Combo Capodanno",
+  "items": [
+   {
+    "code": "K29",
+    "name": "321 e 2027",
+    "file": "K29_321_e_2027.gif",
+    "folder": "10_Combo_Capodanno",
+    "frames": 48,
+    "secs": 5.8
+   },
+   {
+    "code": "K30",
+    "name": "Fuochi brindisi",
+    "file": "K30_fuochi_brindisi.gif",
+    "folder": "10_Combo_Capodanno",
+    "frames": 48,
+    "secs": 5.3
+   },
+   {
+    "code": "K31",
+    "name": "Spumante calice",
+    "file": "K31_spumante_calice.gif",
+    "folder": "10_Combo_Capodanno",
+    "frames": 48,
+    "secs": 5.8
    }
   ]
  }

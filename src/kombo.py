@@ -168,6 +168,45 @@ def k24():   # campana e candela -> slitta e luna
 def k25():   # pallina che oscilla (C07) -> albero al vento (A05)
     return combo2(sub(sc('pallina'), 20), sub(sc('albero_vento'), 20))
 
+
+# ------------------------------------------------------------ combo con le scene nuove (serie D, E)
+def pick(frames, idx):
+    return [frames[k] for k in idx]
+
+
+def k26():   # pupazzo che si costruisce (D25) -> albero di nastro che gira (D15)
+    import eled, fled
+    a = pick(eled.d25()[0], [1, 3, 5, 7, 8, 10, 12, 13, 15, 17, 19, 21, 23, 25, 27, 28, 30, 32, 33, 35, 36, 38, 39])
+    return combo2(a, chunk(fled.d15()[0], 0, 21), 120)
+
+
+def k27():   # pallina che rimbalza (D12) -> schiaccianoci che marcia (D01)
+    import dled, fled
+    return combo2(chunk(fled.d12()[0], 0, 24), chunk(dled.d01()[0], 0, 20), 105)
+
+
+def k28():   # lanterna nella neve (D03) -> tre palline appese (D13)
+    import dled, fled
+    return combo2(chunk(dled.d03()[0], 0, 22), chunk(fled.d13()[0], 0, 22), 110)
+
+
+def k29():   # 3-2-1 (C04) -> il 2026 diventa 2027 (E01)
+    import hled
+    a = pick(cled.c04()[0], [d * 10 + k for d in range(3) for k in (0, 2, 4, 6, 8, 9)])
+    b = pick(hled.e01()[0], [6, 8] + list(range(9, 19)) + list(range(20, 34)))
+    return combo2(a, b, 125)
+
+
+def k30():   # fuochi grandi (E02) -> brindisi (E03)
+    import hled
+    return combo2(sub(hled.e02()[0], 24, 0, 46), chunk(hled.e03()[0], 12, 20), 110)
+
+
+def k31():   # spumante che stappa (N10) -> il calice si riempie (E07)
+    import hled
+    return combo2(pick(nled.n10()[0], [4, 5, 6, 7, 8, 9, 10, 11, 13, 14, 16, 18, 21, 24, 27, 30, 33, 36, 39, 42]), sub(hled.e07()[0], 24, 0, 42), 120)
+
+
 COMBO_NATALE = [
     ("K01_babbo_testone_albero", k01),
     ("K02_albero_si_costruisce_babbo_saluta", k02),
@@ -190,6 +229,14 @@ COMBO_NATALE = [
     ("K23_campana_candela_pallina", k23),
     ("K24_campana_candela_slitta", k24),
     ("K25_pallina_albero_vento", k25),
+    ("K26_pupazzo_albero_di_nastro", k26),
+    ("K27_pallina_rimbalza_schiaccianoci", k27),
+    ("K28_lanterna_palline_appese", k28),
+]
+COMBO_CAPODANNO = [
+    ("K29_321_e_2027", k29),
+    ("K30_fuochi_brindisi", k30),
+    ("K31_spumante_calice", k31),
 ]
 
 
@@ -221,5 +268,5 @@ def write(path, frames, delays):
 if __name__ == '__main__':
     out = sys.argv[1]
     os.makedirs(out, exist_ok=True)
-    for name, fn in COMBO_NATALE:
+    for name, fn in COMBO_NATALE + COMBO_CAPODANNO:
         write(os.path.join(out, name + ".gif"), *fn())
