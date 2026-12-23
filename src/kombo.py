@@ -207,6 +207,22 @@ def k31():   # spumante che stappa (N10) -> il calice si riempie (E07)
     return combo2(pick(nled.n10()[0], [4, 5, 6, 7, 8, 9, 10, 11, 13, 14, 16, 18, 21, 24, 27, 30, 33, 36, 39, 42]), sub(hled.e07()[0], 24, 0, 42), 120)
 
 
+def k32():   # cupola di vetro (D02) -> schiaccianoci che marcia (D01)
+    import dled
+    return combo2(chunk(dled.d02()[0], 0, 24), chunk(dled.d01()[0], 0, 20), 115)
+
+
+def k33():   # folletto che balla (D06) -> campanile di notte (D07)
+    import dled
+    return combo2(chunk(dled.d06()[0], 0, 24), chunk(dled.d07()[0], 0, 20), 105)
+
+
+def k34():   # regali che ballano (D20) -> pupazzo che si costruisce (D25)
+    import eled, fled
+    b = pick(eled.d25()[0], [1, 3, 5, 7, 8, 10, 12, 13, 15, 17, 19, 21, 23, 25, 27, 28, 30, 32, 33, 35, 36, 38, 39])
+    return combo2(chunk(fled.d20()[0], 0, 20), b, 115)
+
+
 COMBO_NATALE = [
     ("K01_babbo_testone_albero", k01),
     ("K02_albero_si_costruisce_babbo_saluta", k02),
@@ -232,6 +248,9 @@ COMBO_NATALE = [
     ("K26_pupazzo_albero_di_nastro", k26),
     ("K27_pallina_rimbalza_schiaccianoci", k27),
     ("K28_lanterna_palline_appese", k28),
+    ("K32_cupola_schiaccianoci", k32),
+    ("K33_folletto_campanile", k33),
+    ("K34_regali_pupazzo", k34),
 ]
 COMBO_CAPODANNO = [
     ("K29_321_e_2027", k29),

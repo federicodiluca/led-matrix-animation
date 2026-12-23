@@ -662,6 +662,30 @@
     "folder": "08_Combo_Natale",
     "frames": 48,
     "secs": 5.3
+   },
+   {
+    "code": "K32",
+    "name": "Cupola schiaccianoci",
+    "file": "K32_cupola_schiaccianoci.gif",
+    "folder": "08_Combo_Natale",
+    "frames": 48,
+    "secs": 5.8
+   },
+   {
+    "code": "K33",
+    "name": "Folletto campanile",
+    "file": "K33_folletto_campanile.gif",
+    "folder": "08_Combo_Natale",
+    "frames": 48,
+    "secs": 4.8
+   },
+   {
+    "code": "K34",
+    "name": "Regali pupazzo",
+    "file": "K34_regali_pupazzo.gif",
+    "folder": "08_Combo_Natale",
+    "frames": 47,
+    "secs": 5.6
    }
   ]
  },
