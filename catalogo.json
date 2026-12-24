@@ -970,76 +970,12 @@
     "secs": 5.3
    },
    {
-    "code": "G04",
-    "name": "Pioggia di luce",
-    "file": "G04_pioggia_di_luce.gif",
-    "folder": "11_Semplici_da_lontano",
-    "frames": 48,
-    "secs": 3.4
-   },
-   {
     "code": "G05",
     "name": "Bastoncino a tutta rete",
     "file": "G05_bastoncino_a_tutta_rete.gif",
     "folder": "11_Semplici_da_lontano",
     "frames": 32,
     "secs": 2.6
-   },
-   {
-    "code": "G06",
-    "name": "Fiamma",
-    "file": "G06_fiamma.gif",
-    "folder": "11_Semplici_da_lontano",
-    "frames": 40,
-    "secs": 3.2
-   },
-   {
-    "code": "G07",
-    "name": "Lampada lava",
-    "file": "G07_lampada_lava.gif",
-    "folder": "11_Semplici_da_lontano",
-    "frames": 48,
-    "secs": 4.8
-   },
-   {
-    "code": "G08",
-    "name": "Onde arcobaleno",
-    "file": "G08_onde_arcobaleno.gif",
-    "folder": "11_Semplici_da_lontano",
-    "frames": 40,
-    "secs": 3.6
-   },
-   {
-    "code": "G09",
-    "name": "Tre cuori che battono",
-    "file": "G09_tre_cuori_che_battono.gif",
-    "folder": "11_Semplici_da_lontano",
-    "frames": 32,
-    "secs": 2.6
-   },
-   {
-    "code": "G10",
-    "name": "Occhioni",
-    "file": "G10_occhioni.gif",
-    "folder": "11_Semplici_da_lontano",
-    "frames": 46,
-    "secs": 5.5
-   },
-   {
-    "code": "G11",
-    "name": "Luna che dorme",
-    "file": "G11_luna_che_dorme.gif",
-    "folder": "11_Semplici_da_lontano",
-    "frames": 40,
-    "secs": 4.8
-   },
-   {
-    "code": "G12",
-    "name": "Farfalla",
-    "file": "G12_farfalla.gif",
-    "folder": "11_Semplici_da_lontano",
-    "frames": 48,
-    "secs": 4.3
    }
   ]
  }
