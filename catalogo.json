@@ -976,6 +976,54 @@
     "folder": "11_Semplici_da_lontano",
     "frames": 32,
     "secs": 2.6
+   },
+   {
+    "code": "G13",
+    "name": "Pupazzo a tutta rete",
+    "file": "G13_pupazzo_a_tutta_rete.gif",
+    "folder": "11_Semplici_da_lontano",
+    "frames": 32,
+    "secs": 3.5
+   },
+   {
+    "code": "G14",
+    "name": "Pinguino a tutta rete",
+    "file": "G14_pinguino_a_tutta_rete.gif",
+    "folder": "11_Semplici_da_lontano",
+    "frames": 32,
+    "secs": 3.5
+   },
+   {
+    "code": "G15",
+    "name": "Folletto a tutta rete",
+    "file": "G15_folletto_a_tutta_rete.gif",
+    "folder": "11_Semplici_da_lontano",
+    "frames": 32,
+    "secs": 3.5
+   },
+   {
+    "code": "G16",
+    "name": "Befana a tutta rete",
+    "file": "G16_befana_a_tutta_rete.gif",
+    "folder": "11_Semplici_da_lontano",
+    "frames": 32,
+    "secs": 3.8
+   },
+   {
+    "code": "G17",
+    "name": "Tre palline si riempiono",
+    "file": "G17_tre_palline_si_riempiono.gif",
+    "folder": "11_Semplici_da_lontano",
+    "frames": 48,
+    "secs": 5.3
+   },
+   {
+    "code": "G18",
+    "name": "Campana d oro",
+    "file": "G18_campana_d_oro.gif",
+    "folder": "11_Semplici_da_lontano",
+    "frames": 32,
+    "secs": 3.5
    }
   ]
  }
